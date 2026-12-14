@@ -2,9 +2,9 @@
 
 ## Executive summary
 
-This personal Industrial Engineering case study evaluates a manual pen assembly line designed to meet demand of 1,100 finished pens per shift. The original three-station configuration has a packaging and inspection bottleneck. A four-station alternative redistributes the existing tasks without changing their assumed processing times.
+The goal of this project is to design a manual pen assembly line that can produce 1,100 finished pens per shift. In the three-station design, the last station takes the longest because it handles cap fitting, inspection and packing. The proposed design moves packing to a fourth station.
 
-The analytical model estimates a 50% increase in theoretical capacity. Simulation results and an incremental cost analysis support further evaluation of the proposed layout before committing to equipment and labor expenditures.
+The calculated capacity increases by 50%. The simulation and cost analysis examine whether adding a fourth operator and workstation is worthwhile.
 
 [Executive summary (PDF)](reports/executive_summary.pdf) · [Technical report (PDF)](reports/technical_report.pdf) · [Excel engineering workbook](excel/engineering.xlsx)
 
@@ -79,7 +79,7 @@ The Python model evaluates 100 paired shifts for the nominal scenario using fixe
 
 ![Production capacity comparison](figures/capacity.png)
 
-The proposed configuration meets demand on a mean-output basis under the nominal assumptions. This is a modeled estimate, not a guarantee of daily service performance. The simulation also evaluates different processing-time variability and productive shift lengths; see [sensitivity results](results/sensitivity.csv) and [simulation records](results/simulation.csv).
+The four-station design produces enough good pens to meet demand on average in the simulation. Actual daily output may vary. The simulation also evaluates different processing-time variability and productive shift lengths; see [sensitivity results](results/sensitivity.csv) and [simulation records](results/simulation.csv).
 
 ## Engineering economics
 
@@ -101,11 +101,11 @@ Payback divides equipment investment by incremental net contribution per shift. 
 
 Pilot the fourth station before investing in a permanent redesign. Collect actual task times, demand, downtime, defect rates and equipment quotations. Monitor daily good output, workstation cycle times and defects by category. Verify writing function and assembly integrity, workstation reach distances, adjustable work surfaces and aisle clearance before implementation.
 
-Unlimited buffers, component availability and simplified quality losses limit the model's ability to represent an operating factory. Real observations are necessary to validate throughput and financial feasibility.
+The model does not account for material shortages, limited buffer space or rework. Actual production measurements are needed to confirm the output and cost estimates.
 
 ## Data and Methods Disclosure
 
-This is a personal academic design case study developed with AI assistance. All process times, costs and operating inputs are synthetic engineering assumptions, not observed factory data. No company partnership, site visit or physical implementation is represented.
+This is a personal engineering design project using assumed task times, costs and operating conditions rather than factory measurements. The proposed design has not been implemented. AI assisted with model development and documentation.
 
 ## Reproduce the analysis
 
