@@ -1,0 +1,30 @@
+{
+  "Baseline": {
+    "loads": [
+      20.0,
+      20.0,
+      30.0
+    ],
+    "capacity": 840,
+    "efficiency": 0.7777777777777778,
+    "mean_good": 829.98,
+    "mean_completed": 838.29
+  },
+  "Redesign": {
+    "loads": [
+      20.0,
+      20.0,
+      20.0,
+      10.0
+    ],
+    "capacity": 1260,
+    "efficiency": 0.875,
+    "mean_good": 1239.98,
+    "mean_completed": 1252.19
+  },
+  "economics": [
+    67.018,
+    29.84272881912322,
+    39665.96168294515
+  ]
+}

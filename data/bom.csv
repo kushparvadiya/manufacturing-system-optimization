@@ -1,0 +1,7 @@
+Component,Quantity,Assumed unit cost USD
+Barrel,1,0.12
+Refill,1,0.18
+Spring,1,0.03
+Tip,1,0.05
+Cap,1,0.06
+Packaging,1,0.04
